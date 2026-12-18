@@ -1,5 +1,15 @@
 # Andy Segment Display Card V2.2.4
 
+## Project status — no longer actively maintained
+
+AI is changing the way we build and customize Home Assistant. As AI-assisted development becomes more accessible, creating dashboards and cards tailored to individual homes is becoming a more natural part of the experience.
+
+In this evolving landscape, I’ve decided to bring active maintenance of the Andy cards to a close. These projects will remain available for anyone to use, learn from, and build upon.
+
+Thank you to everyone who has used these cards, shared ideas, and contributed along the way.
+
+**This project is no longer actively maintained. No further updates or support are planned, and compatibility with future Home Assistant versions is not guaranteed.**
+
 ### 7-segment mode (numeric) Dot-matrix mode (text) & Plain text
 ![Preview of display](Images/segment-display-card.png)
 ![Preview of progressbar1](Images/segmentrows.png)
@@ -88,24 +98,6 @@ Features:
 
 Configuration
 All options are available in the visual editor. YAML mode is also supported.
-
-
-
-
-
-
-## ☕ Support the project 
-I’m a Home Automation enthusiast who spends way too many late nights building custom cards, dashboards and small tools for Home Assistant.
-I love creating clean, useful UI components and sharing them for free with the community, and I try to help others whenever I can with ideas, code and support.
-If you enjoy my work or use any of my cards in your setup, your support means a lot and helps me keep experimenting, improving and maintaining everything.
-
-<a href="https://www.buymeacoffee.com/AndyBonde" target="_blank">
-  <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" width="160">
-</a>
-
-
-
-
 
 
 
